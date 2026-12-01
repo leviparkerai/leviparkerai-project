@@ -1,2 +1,18 @@
 # leviparkerai-project
-A collection of useful scripts
+
+Personal projects and experiments.
+
+## About
+
+I'm learning Python and JavaScript, and exploring open source.
+
+## Getting started
+
+```bash
+git clone https://github.com/leviparkerai/leviparkerai-project.git
+cd leviparkerai-project
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
